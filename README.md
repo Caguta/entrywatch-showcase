@@ -4,6 +4,8 @@
 
 [Product website](https://entrywatch.app) · [Developer profile](https://github.com/Caguta)
 
+**Release status:** An early version is available on Google Play; development continues.
+
 ## The problem
 
 Confined space entry controllers (Topmen) need to maintain accurate personnel records, atmospheric monitoring logs and safety documentation, often in locations with little or no connectivity. Paper-based workflows can make record keeping and shift handovers cumbersome.
