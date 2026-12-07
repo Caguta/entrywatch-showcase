@@ -4,7 +4,7 @@
 
 [Product website](https://entrywatch.app) · [Developer profile](https://github.com/Caguta)
 
-**Release status:** An early version is available on Google Play; development continues.
+**Release status:** An early version is available on [Google Play](https://play.google.com/store/apps/details?id=com.brope.entrywatch); development continues.
 
 ## The problem
 
