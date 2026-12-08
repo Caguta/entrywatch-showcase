@@ -45,7 +45,34 @@ UK confined space regulations, ACOP L101 and EH40 inform the product's design co
 
 ## Product screenshots
 
-Visit [entrywatch.app](https://entrywatch.app) for product information. Additional demonstration material will be added to this showcase when available.
+Screenshots show a development demonstration using fictional data; features may differ from the current Google Play release.
+
+### Operational workflow
+
+<p align="center">
+<img src="01_home_dark.png" width="250" alt="Home dashboard">
+<img src="02_pre_entry_checklist_dark.png" width="250" alt="Pre-entry checklist">
+<img src="03_live_tracker_dark.png" width="250" alt="Live personnel tracking">
+</p>
+
+### Safety and multi-day operations
+
+<p align="center">
+<img src="04_safety_check_dark.png" width="250" alt="Periodic safety check">
+<img src="05_emergency_dark.png" width="250" alt="Emergency workflow">
+<img src="06_multi_day_job_dark.png" width="250" alt="Multi-day job records">
+</p>
+
+### Light theme
+
+<p align="center">
+<img src="01_home_light.png" width="250" alt="Light theme dashboard">
+<img src="03_live_tracker_light.png" width="250" alt="Light theme live tracker">
+<img src="04_safety_check_light.png" width="250" alt="Light theme safety check">
+</p>
+
+[Light theme pre-entry checklist](02_pre_entry_checklist_light.png)
+
 
 ## About the builder
 
